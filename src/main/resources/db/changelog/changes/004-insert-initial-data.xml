@@ -1,0 +1,11 @@
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog">
+
+    <changeSet id="004-insert-initial-wallet" author="shiv">
+        <insert tableName="wallet">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="user_id" valueComputed="gen_random_uuid()"/>
+            <column name="balance" valueNumeric="1000.00"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>
